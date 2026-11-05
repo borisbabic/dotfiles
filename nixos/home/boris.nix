@@ -8,6 +8,10 @@
   # };
   # systray proxy
   # enables wine systrays to be in regular wayland systray
+  services.syncthing = {
+    enable = true;
+    guiAddress = "0.0.0.0:8384"; # By default syncthing only listens to localhost
+  };
   services.xembed-sni-proxy = {
     enable = true;
   };

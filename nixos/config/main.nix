@@ -16,7 +16,8 @@
       ./hsguru.nix
       ./dell_audio_toggle.nix
       ./android_dev.nix
-      #./features/obs.nix
+      ./features/obs.nix
+      # ./features/syncthing.nix
       #./mango.nix
       #./niri.nix
       ./plasma.nix
@@ -268,6 +269,7 @@
     nixd
     claude-code
     zed-editor
+    koreader
     chatterino7
     streamlink
     webcord-vencord
