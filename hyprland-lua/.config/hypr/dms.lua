@@ -17,8 +17,8 @@ hl.window_rule({
 
 local mainMod = require("variables").mainMod
 
+hl.bind(mainMod .. " + SUPER_L", hl.dsp.exec_cmd("dms ipc call spotlight toggle"), { release = true })
 for keys, exec in pairs({
-	["SUPER_L"] = "spotlight toggle",
 	["space"] = "spotlight toggle",
 	["V"] = "clipboard toggle",
 	["P"] = "processlist toggle",

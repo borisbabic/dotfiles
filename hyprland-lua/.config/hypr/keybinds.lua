@@ -108,11 +108,11 @@ hl.bind(mainMod .. " + SHIFT + mouse:273", hl.dsp.window.resize({ keep_aspect_ra
 -- 		hl.dispatch(hl.dsp.window.resize())
 -- 	end
 -- end, { mouse = true })
-hl.bind(
-	mainMod .. " + SHIFT + mouse:273",
-	hl.dsp.window.set_prop({ prop = "keep_aspect_ratio", value = "0" }),
-	{ mouse = true, release = true }
-)
+-- hl.bind(
+-- 	mainMod .. " + SHIFT + mouse:273",
+-- 	hl.dsp.window.set_prop({ prop = "keep_aspect_ratio", value = "0" }),
+-- 	{ mouse = true, release = true }
+-- )
 -- Laptop multimedia keys for volume and LCD brightness
 -- hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 5%+"), { locked = true, repeating = true })
 -- hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"),      { locked = true, repeating = true })
