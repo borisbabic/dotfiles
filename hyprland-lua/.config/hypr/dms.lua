@@ -53,14 +53,6 @@ for keys, exec in pairs({
 	hl.bind(keys, hl.dsp.exec_cmd("dms ipc call " .. exec), { locked = true, repeating = true })
 end
 
-for keys, exec in pairs({
-	Print = "",
-	[mainMod .. " + Print"] = "window",
-	["CONTROL + PRINT"] = "full",
-	["CONTROL + SHIFT + PRINT"] = "all",
-}) do
-	hl.bind(keys, hl.dsp.exec_cmd("dms screenshot " .. exec))
-end
 require("dms.colors")
 require("dms.cursor")
 require("dms.layout")

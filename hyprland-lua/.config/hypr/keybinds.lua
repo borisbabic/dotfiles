@@ -32,6 +32,29 @@ hl.bind(mainMod .. " + SHIFT + P", function()
 	hl.dispatch(hl.dsp.window.pin())
 end)
 
+local screenshot_date = "$(date +'%Y-%m-%d_%H-%M-%S')"
+local grimblast_all = "grimblast copysave screen ~/Pictures/Screenshots/screenshot_"
+	.. screenshot_date
+	.. "_grimblast.png"
+hl.bind("CONTROL + SHIFT + PRINT", hl.dsp.exec_cmd(grimblast_all))
+hl.bind("ALT + CONTROL + SHIFT + PRINT", hl.dsp.exec_cmd(grimblast_all .. " -f "))
+for keys, mode in pairs({
+	-- with mainMod to select
+	-- with ALT to freeze
+	Print = "region",
+	["SHIFT + Print"] = "window",
+	["CONTROL + PRINT"] = "output",
+}) do
+	local base = "hyprshot --output-folder=/home/boris/Pictures/Screenshots/ --filename=screenshot_"
+		.. screenshot_date
+		.. "_hyprshot.png -m "
+		.. mode
+	hl.bind(keys, hl.dsp.exec_cmd(base .. " -m active"))
+	hl.bind(mainMod .. " + " .. keys, hl.dsp.exec_cmd(base))
+	hl.bind("ALT + " .. keys, hl.dsp.exec_cmd(base .. " -m active -z"))
+	hl.bind(mainMod .. " + ALT + " .. keys, hl.dsp.exec_cmd(base .. " -z"))
+end
+
 -- Directional keybinds
 for _, dir in ipairs({ "left", "right", "up", "down" }) do
 	hl.bind(mainMod .. " + " .. dir, hl.dsp.focus({ direction = dir }))

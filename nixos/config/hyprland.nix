@@ -36,6 +36,7 @@
     #lsp
     hyprls
     hyprlock
+    hyprshot
 
     #launcher
     hyprlauncher
