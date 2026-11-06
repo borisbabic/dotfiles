@@ -28,6 +28,7 @@ for keys, exec in pairs({
 	["W"] = "widget toggle weather",
 	["O"] = "hypr toggle overview",
 	["L"] = "lock lock",
+	["D"] = "dash toggle 0",
 	["A"] = "bar toggleAutoHide id laptop_bar",
 	["CTRL + A"] = "bar toggleAutoHide id dell_bar",
 }) do

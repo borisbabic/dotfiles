@@ -43,6 +43,9 @@ require("autostart")
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
 --
 
+hl.env("QT_QPA_PLATFORMTHEME", "hyprqt6engine")
+hl.env("QT_STYLE_OVERRIDE", "Union")
+
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")
 
@@ -116,7 +119,7 @@ hl.config({
 		no_hardware_cursors = true,
 	},
 	misc = {
-		focus_on_activate = true,
+		focus_on_activate = false,
 		force_default_wallpaper = -1, -- Set to 0 or 1 to disable the anime mascot wallpapers
 		disable_hyprland_logo = false, -- If true disables the random hyprland logo / anime girl background. :(
 	},
@@ -124,7 +127,7 @@ hl.config({
 		force_zero_scaling = true,
 	},
 	render = {
-		direct_scanout = 2,
+		-- direct_scanout = 2,
 		cm_auto_hdr = 1,
 	},
 })
@@ -289,4 +292,24 @@ hl.window_rule({
 		-- title = "^(Battlegrounds)$",
 	},
 	float = "0",
+})
+
+hl.window_rule({
+	match = {
+		class = "^(hearthstone.exe)$",
+	},
+	render_unfocused = true,
+})
+
+hl.window_rule({
+	match = {
+		class = "brave-browser",
+	},
+	no_screen_share = true,
+})
+
+hl.window_rule({
+	name = "games-immediate",
+	match = { class = "^(steam_app_.*|gamescope|.*\\.exe)$" },
+	immediate = true, -- optional: allow tearing for lower latency
 })
