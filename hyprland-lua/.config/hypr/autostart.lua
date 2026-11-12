@@ -76,6 +76,7 @@ local function auto_start()
 		-- could probably turn off notif as an alternative
 		exec("chatterino", ids.vertical .. "3 silent", "sleep 10")
 		exec("vesktop", ids.vertical .. "3 silent")
+		-- exec("kitty -e concord", ids.vertical .. "3 silent")
 		exec("whatsapp-electron", ids.vertical .. "5 silent")
 		exec("Telegram", ids.vertical .. "5 silent")
 		-- exec("env LUTRIS_SKIP_INIT=1 lutris lutris:rungameid/3", ids.vertical .. "5 silent")
@@ -88,6 +89,7 @@ local function auto_start()
 	-- exec("stremio", ids.hdmi .. "1")
 	exec("spotify", ids.vertical .. "5 silent")
 	exec("maestral_qt", ids.vertical .. "7 silent")
+	exec("stremio-service", ids.vertical .. "7 silent")
 end
 
 hl.on("hyprland.start", auto_start)
