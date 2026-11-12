@@ -42,9 +42,6 @@ let withEmptyModuleCerts =
     HandleLidSwitchExternalPower = "suspend";
     HandleLidSwitch = "suspend";
   };
-  services.scx = {
-    enable = false;
-  };
   services.scx-loader = {
     enable = true;
     # Pulls the default TOML policies for gaming, power saving, etc.
@@ -54,16 +51,16 @@ let withEmptyModuleCerts =
   };
 
   # disable it by default
-  systemd.services.cardwired.wantedBy = lib.mkForce [];
-  services.cardwired = { 
-    enable = true;
-    settings = {
-      battery_auto_switch = false;
-      external_display_auto_switch = true;
-      experimental_nvidia_block = true;
-      battery_auto_switch_mode = "smart";
-    };
-  };
+  # systemd.services.cardwired.wantedBy = lib.mkForce [];
+  # services.cardwired = { 
+  #   enable = true;
+  #   settings = {
+  #     battery_auto_switch = false;
+  #     external_display_auto_switch = true;
+  #     experimental_nvidia_block = true;
+  #     battery_auto_switch_mode = "smart";
+  #   };
+  # };
   services.hardware.openrgb.enable = true;
   environment.systemPackages = with pkgs; [
     openrgb-with-all-plugins

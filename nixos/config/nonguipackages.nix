@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ inputs, pkgs, ... }:
 let
   for_lazyvim = with pkgs; [
     lazygit
@@ -42,7 +42,8 @@ in
 
   # programs.adb.enable = true;
   environment.systemPackages = with pkgs; [
-    concord-tui
+    # concord-tui
+    #inputs.concord-tui.packages.${pkgs.stdenv.hostPlatform.system}.default
     android-tools
 
     #beets
@@ -59,6 +60,7 @@ in
     expect # provides unbuffer which allows you to do something like `unbuffer command | tee file` and preserve color
 
     fd # find alternative
+    feh # image viewer
     #   _                      _            _     _       _          _   _     _
     #  | |_ _   _ _ __ _ __   | |_ _____  _| |_  (_)_ __ | |_ ___   | |_| |__ (_)___
     #  | __| | | | '__| '_ \  | __/ _ \ \/ / __| | | '_ \| __/ _ \  | __| '_ \| / __|

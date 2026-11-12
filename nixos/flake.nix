@@ -39,6 +39,11 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # concord-tui = {
+    #   url = "github:borisbabic/concord";
+    #   inputs.nixpkgs.follows = "nixpkgs";
+    #
+    # };
   };
   outputs = { self, sops-nix, nix-flatpak, nixpkgs, clutch-notifier, home-manager, hyprqt6engine, ... }@inputs:
     {
@@ -60,6 +65,18 @@
             users.boris = ./home/boris.nix;
           };
           nixpkgs.overlays = [
+            # (final: prev: {
+            #   concord-tui = prev.concord-tui.overrideAttrs (old: {
+            #       version = "fork-main";
+            #       src = prev.fetchFromGitHub {
+            #         owner = "borisbabic";
+            #         repo = "concord";
+            #         tag = "hide";
+            #         hash = "sha256-8HqG2kaUP9pld4fDYOv1Y8YPTIdIsK73ElH2+9UyCPM=";
+            #       };
+            #
+            #     });
+            # })
             # (final: prev: {
             #     heroic = let noOverride =
             #       prev.lib.versionAtLeast prev.heroic.version "2.22.4";
