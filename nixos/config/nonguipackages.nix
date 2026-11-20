@@ -72,7 +72,7 @@ in
     git
     hdparm
     # <system monitors>
-    glances # monitoring, shows more stuff than htop
+    #glances # monitoring, shows more stuff than htop
     # provides dgop
     dux-gop
     btop
