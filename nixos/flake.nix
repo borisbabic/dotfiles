@@ -136,9 +136,9 @@
                     src = prev.fetchFromGitHub {
                       owner = "seventv";
                       repo = "chatterino7";
-                      rev = "752cabc4398f552caae31c38b529990093816424";
+                      rev = "e4c3787f232e020e1dd26f5751da9f7c4c0070c2";
                       fetchSubmodules = true;
-                      hash = "sha256-NbdvKUynXABuMdWHEjRg3OstbMnyL7iUf8KIWgMJXm8=";
+                      hash = "sha256-5YXRnyxO3YM37DBsrs3yDnqQuHQdOHhMJZSPhfH6mQE=";
                     };
                   })
                 );
