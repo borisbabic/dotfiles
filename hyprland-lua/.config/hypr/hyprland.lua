@@ -313,3 +313,16 @@ hl.window_rule({
 	match = { class = "^(steam_app_.*|gamescope|.*\\.exe)$" },
 	immediate = true, -- optional: allow tearing for lower latency
 })
+hl.window_rule({
+	name = "chatterino-game-card-activate",
+	match = {
+		class = "com.chatterino.chatterino",
+		title = ".*Usercard.*",
+	},
+	maximize = true,
+	focus_on_activate = true,
+})
+
+-- DMS Include Configs
+require("dms.binds")
+require("dms.binds-user")
