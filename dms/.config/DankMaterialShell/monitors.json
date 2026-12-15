@@ -5,11 +5,26 @@
       "id": "profile_1775836707264_w9bitc",
       "name": "Desktop Mode",
       "outputs": {
+        "DP-2": {
+          "mode": "3840x2160@30.000",
+          "position": {
+            "x": 3220,
+            "y": 0
+          },
+          "scale": 2,
+          "transform": "90",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "colorManagement": "auto",
+            "vrr": 0
+          }
+        },
         "eDP-1": {
           "mode": "2560x1600@165.000",
           "position": {
             "x": 0,
-            "y": 0
+            "y": 1440
           },
           "scale": 1.6,
           "transform": "Normal",
@@ -18,33 +33,14 @@
           "hyprland": {
             "sdrSaturation": 1.5,
             "bitdepth": 10,
-            "colorManagement": "auto"
-          }
-        }
-      }
-    },
-    {
-      "id": "profile_1775916557870_sakeb4",
-      "name": "Laptop only",
-      "outputs": {
-        "DP-2": {
-          "mode": "3840x2160@30.000",
-          "position": {
-            "x": 2560,
-            "y": 0
-          },
-          "scale": 2,
-          "transform": "90",
-          "vrr": false,
-          "disabled": false,
-          "hyprland": {
-            "colorManagement": "auto"
+            "colorManagement": "auto",
+            "vrr": 0
           }
         },
         "HDMI-A-2": {
-          "mode": "3840x2160@60.000",
+          "mode": "3840x2160@120.000",
           "position": {
-            "x": 0,
+            "x": 660,
             "y": 0
           },
           "scale": 1.5,
@@ -52,27 +48,10 @@
           "vrr": false,
           "disabled": false,
           "hyprland": {
-            "disabled": false,
-            "colorManagement": "auto",
+            "sdrSaturation": 1.5,
             "bitdepth": 10,
-            "sdrSaturation": 1.5
-          }
-        },
-        "eDP-1": {
-          "mode": "2560x1600@165.000",
-          "position": {
-            "x": 275,
-            "y": 1440
-          },
-          "scale": 1.5,
-          "transform": "Normal",
-          "vrr": false,
-          "disabled": false,
-          "hyprland": {
-            "colorManagement": "auto",
-            "disabled": false,
-            "bitdepth": 10,
-            "sdrSaturation": 1.5
+            "vrr": 2,
+            "disabled": false
           }
         }
       }
@@ -181,11 +160,71 @@
             "x": 0,
             "y": 1440
           },
-          "scale": 1.6015625,
+          "scale": 1.6,
           "transform": "Normal",
           "vrr": false,
           "disabled": false,
-          "hyprland": {}
+          "hyprland": {
+            "sdrSaturation": 1.5,
+            "bitdepth": 10,
+            "colorManagement": "auto",
+            "vrr": 0
+          }
+        },
+        "HDMI-A-2": {
+          "mode": "3840x2160@60.000",
+          "position": {
+            "x": 942,
+            "y": 0
+          },
+          "scale": 1.5,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "sdrSaturation": 1.5,
+            "bitdepth": 10,
+            "vrr": 0,
+            "disabled": false
+          }
+        },
+        "DP-2": {
+          "mode": "3840x2160@30.000",
+          "position": {
+            "x": 3502,
+            "y": 0
+          },
+          "scale": 2,
+          "transform": "90",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "colorManagement": "auto",
+            "vrr": 0
+          }
+        }
+      }
+    },
+    {
+      "id": "profile_1796933724286_lghw174",
+      "name": "Laptop below",
+      "outputs": {
+        "eDP-1": {
+          "mode": "2560x1600@165.000",
+          "position": {
+            "x": 283,
+            "y": 1440
+          },
+          "scale": 1.6,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "sdrSaturation": 1.5,
+            "bitdepth": 10,
+            "colorManagement": "auto",
+            "vrr": 0
+          }
         },
         "HDMI-A-2": {
           "mode": "3840x2160@120.000",
@@ -197,7 +236,12 @@
           "transform": "Normal",
           "vrr": false,
           "disabled": false,
-          "hyprland": {}
+          "hyprland": {
+            "sdrSaturation": 1.5,
+            "bitdepth": 10,
+            "vrr": 2,
+            "disabled": false
+          }
         },
         "DP-2": {
           "mode": "3840x2160@30.000",
@@ -209,7 +253,11 @@
           "transform": "90",
           "vrr": false,
           "disabled": false,
-          "hyprland": {}
+          "hyprland": {
+            "colorManagement": "auto",
+            "vrr": 0,
+            "disabled": false
+          }
         }
       }
     }

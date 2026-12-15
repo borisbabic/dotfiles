@@ -1,56 +1,77 @@
 {
   "lockfileVersion": 1,
   "plugins": {
+    "aiOverviewControl": {
+      "repo": "https://github.com/bernardopg/AiOverviewControl",
+      "commit": "f580e696ec4646fe4a25385ec5db05b6104392f4"
+    },
     "airQuality": {
       "repo": "https://github.com/szabolcsf/dms-air-quality",
       "commit": "aff8f56bc8bce96d6d5bbe9df388b4ea57aa8544"
     },
+    "antigravityUsage": {
+      "repo": "https://github.com/FeikoWielsma/dms-antigravity-cli",
+      "commit": "b10676be20679702a3c5941e638972c32858a604"
+    },
     "claudeCodeUsage": {
       "repo": "https://github.com/titeya/dms-claudecode",
-      "commit": "20a936f20c4785647a8317c9f60e7b168ca25b5b"
+      "commit": "d83dd137ee68480b85c733f5920fa24e6f9904b5"
     },
     "dankBatteryAlerts": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankBatteryAlerts",
-      "commit": "141841fc85e01494df6d217bd5a27c65da87256d"
+      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
     },
     "dankDesktopWeather": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankDesktopWeather",
-      "commit": "141841fc85e01494df6d217bd5a27c65da87256d"
+      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
     },
     "dankGifSearch": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankGifSearch",
-      "commit": "141841fc85e01494df6d217bd5a27c65da87256d"
+      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
     },
     "dankHyprlandWindows": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankHyprlandWindows",
-      "commit": "141841fc85e01494df6d217bd5a27c65da87256d"
+      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
+    },
+    "dankKDEConnect": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankKDEConnect",
+      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
     },
     "dankLauncherKeys": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankLauncherKeys",
-      "commit": "141841fc85e01494df6d217bd5a27c65da87256d"
+      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
     },
     "dankStickerSearch": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankStickerSearch",
-      "commit": "141841fc85e01494df6d217bd5a27c65da87256d"
+      "commit": "12097b6b8ba28807c163aee7443f4de87ea57eff"
     },
     "dmsLenovoBatterySettings": {
       "repo": "https://github.com/neoscaler/dms-lenovo-battery-settings",
-      "commit": "3cbed7f4d0c944eba1b05ed55d5ad88709bcae0d"
+      "commit": "4dc528411a2c6e5872bad21b0df42d074ded07a4"
+    },
+    "emojiLauncher": {
+      "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
+      "commit": "cd7bbba76c0d9b8da65337de5125659846e1ce5c"
+    },
+    "nixPackageRunner": {
+      "repo": "https://github.com/iahccc/NixPackageRunner",
+      "commit": "77deeb702e77c5eae61f1fcf011bf9e42f3d51b1"
     },
     "nvidiaGpuMonitor": {
       "repo": "https://github.com/TEJASJONDHALE/dms-nvidia-gpu-monitor",
-      "commit": "58123831e7bbe04a1aa54c11c172d91f08a8a6f9"
+      "commit": "fa2bb87a25ddac85d3a77eead11ac80fccc24154"
     },
     "simpleAudioControl": {
       "repo": "https://github.com/Dadangdut33/dms-plugins",
       "path": "SimpleAudioControl",
-      "commit": "2777243d14fdbe184dbf18907097909c086e2179"
+      "commit": "63fe6b87c497f1f7c2ea61432716817db1c5c3a4"
     }
   }
 }

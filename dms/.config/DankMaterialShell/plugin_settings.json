@@ -86,5 +86,22 @@
   },
   "claudeCodeUsage": {
     "enabled": true
+  },
+  "antigravityUsage": {
+    "enabled": true
+  },
+  "aiOverviewControl": {
+    "enabled": true,
+    "showRemainingQuota": "false",
+    "pillCompact": "false",
+    "providerSelection": "claude,antigravity",
+    "pillProviders": "claude,antigravity",
+    "antigravityAccounts": "{}",
+    "pinnedProviders": "",
+    "barWindowOverrides": "",
+    "notifyThresholds": "",
+    "pillShowNames": "false",
+    "pillTooltip": "true",
+    "pillMode": "custom"
   }
 }
