@@ -89,7 +89,12 @@ end
 
 hl.bind(mainMod .. "+ G", HS.dsp.grab_rogue_windows())
 hl.bind(mainMod .. " + SHIFT + D", HS.dsp.workspace.swap_monitors({ monitor1 = "current", monitor2 = "+1" }))
-hl.bind(mainMod .. " + CTRL + H", hl.dsp.exec_cmd("env LUTRIS_SKIP_INIT=1 lutris lutris:rungameid/19"))
+hl.bind(
+	mainMod .. " + CTRL + H",
+	hl.dsp.exec_cmd(
+		"~/Games/Lutris/battlenet/update-firestone.sh --if-newer && env LUTRIS_SKIP_INIT=1 lutris lutris:rungameid/19"
+	)
+)
 hl.bind(
 	mainMod .. " + CTRL + D",
 	hl.dsp.exec_cmd("kitty --session ~/dotfiles/kitty/.config/kitty/sessions/hsguru_dev", { workspace = "22" })
