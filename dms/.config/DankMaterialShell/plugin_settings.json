@@ -95,7 +95,7 @@
     "showRemainingQuota": "false",
     "pillCompact": "false",
     "providerSelection": "claude,antigravity",
-    "pillProviders": "claude,antigravity",
+    "pillProviders": "antigravity",
     "antigravityAccounts": "{}",
     "pinnedProviders": "",
     "barWindowOverrides": "",

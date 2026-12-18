@@ -211,7 +211,7 @@
       ],
       "rightWidgets": [
         {
-          "id": "claudeCodeUsage",
+          "id": "aiOverviewControl",
           "enabled": true
         },
         {
