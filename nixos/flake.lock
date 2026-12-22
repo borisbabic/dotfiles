@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1770520512,
-        "narHash": "sha256-w060RyAGhXyICKa/WU6EHxgY2XySofAWJbUyCdSAbEc=",
+        "lastModified": 1797567766,
+        "narHash": "sha256-rwV9iCPeHFo7+jdCvJmtVqYJdyh1VXZiaLT1ErNN8Cc=",
         "owner": "borisbabic",
         "repo": "clutch-notifier",
-        "rev": "38918f61080a0a9ffa4a948550c840502a3bdc5a",
+        "rev": "18e70f57b565f2a7d4dcf11c3a4cd78c9a324e33",
         "type": "github"
       },
       "original": {
@@ -44,16 +44,17 @@
     "dank-calendar": {
       "inputs": {
         "dank-qml-common": "dank-qml-common",
+        "dux-qt-runtime": "dux-qt-runtime",
         "nixpkgs": [
           "nixpkgs"
         ]
       },
       "locked": {
-        "lastModified": 1789138010,
-        "narHash": "sha256-f2moZqMyPxtmii/wWNihZ2Wyo/2krOnGiGuET7PbSqY=",
+        "lastModified": 1797553979,
+        "narHash": "sha256-KyH4oJZuwicn0OuYQeED9jXH4GZuaTz76UZoF74vDww=",
         "owner": "AvengeMedia",
         "repo": "dankcalendar",
-        "rev": "22c0df043d050149cbaa6990cafacfeadfc3f921",
+        "rev": "6d03f6672af85e182ddac662fbdae0da41b94135",
         "type": "github"
       },
       "original": {
@@ -65,16 +66,16 @@
     "dank-qml-common": {
       "flake": false,
       "locked": {
-        "lastModified": 1788219423,
-        "narHash": "sha256-U4WBPh+pfM2IRF+IOWWHaw3cWaR1kYtl+Rdp7i9S2OQ=",
-        "owner": "AvengeMedia",
-        "repo": "dank-qml-common",
-        "rev": "a9ae19facd460a4150da269dafcfb044b0dd9eea",
+        "lastModified": 1797534662,
+        "narHash": "sha256-eGI8BrI4tBsJOOmROGzqqVVxJhLNziJRt9VrYjU3R3A=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-qml-common",
+        "rev": "9a497ba214d56861258cb2655d0353bd95982bc2",
         "type": "github"
       },
       "original": {
-        "owner": "AvengeMedia",
-        "repo": "dank-qml-common",
+        "owner": "duxlabs-dev",
+        "repo": "dux-qml-common",
         "type": "github"
       }
     },
@@ -85,16 +86,37 @@
         ]
       },
       "locked": {
-        "lastModified": 1788154251,
-        "narHash": "sha256-82gY3/Is98y7Ibpk5JopgSZubPqPH/Ba8s56azGY5B4=",
+        "lastModified": 1797563814,
+        "narHash": "sha256-NOffzKZ9tK6hyDPQNb5QB1rf8ab/XZxpua5tAZHiBDs=",
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
-        "rev": "900398fbc01b1d48dbd3332b8e0f817632d441dd",
+        "rev": "71c229e928203bd261ec643bb90219b71219d997",
         "type": "github"
       },
       "original": {
         "owner": "AvengeMedia",
         "repo": "dms-plugin-registry",
+        "type": "github"
+      }
+    },
+    "dux-qt-runtime": {
+      "inputs": {
+        "nixpkgs": [
+          "dank-calendar",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797544003,
+        "narHash": "sha256-w2xhmaGgSvensKfn1RTLUoeaVEB30nbIJywbBdGs9JI=",
+        "owner": "duxlabs-dev",
+        "repo": "dux-qt-runtime",
+        "rev": "113cb718646bd6d13b48f8089b5111649a58b37c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "duxlabs-dev",
+        "repo": "dux-qt-runtime",
         "type": "github"
       }
     },
