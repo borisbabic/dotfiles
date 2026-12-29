@@ -43,8 +43,8 @@ require("autostart")
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Environment-variables/
 --
 
-hl.env("QT_QPA_PLATFORMTHEME", "hyprqt6engine")
-hl.env("QT_STYLE_OVERRIDE", "Union")
+hl.env("QT_QPA_PLATFORMTHEME", "qt5ct")
+-- hl.env("QT_STYLE_OVERRIDE", "Union")
 
 hl.env("XCURSOR_SIZE", "24")
 hl.env("HYPRCURSOR_SIZE", "24")

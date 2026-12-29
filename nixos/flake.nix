@@ -39,13 +39,17 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    nix-index-database = {
+      url = "github:nix-community/nix-index-database";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     # concord-tui = {
     #   url = "github:borisbabic/concord";
     #   inputs.nixpkgs.follows = "nixpkgs";
     #
     # };
   };
-  outputs = { self, sops-nix, nix-flatpak, nixpkgs, clutch-notifier, home-manager, hyprqt6engine, ... }@inputs:
+  outputs = { self, sops-nix, nix-flatpak, nixpkgs, clutch-notifier, home-manager, hyprqt6engine, nix-index-database, ... }@inputs:
     {
     nixosConfigurations.nixos-legion5 = nixpkgs.lib.nixosSystem {
       specialArgs = {
@@ -62,6 +66,9 @@
           home-manager = {
             useGlobalPkgs = true;
             useUserPackages = true;
+            sharedModules = [
+              nix-index-database.homeModules.nix-index
+            ];
             users.boris = ./home/boris.nix;
           };
           nixpkgs.overlays = [
