@@ -21,6 +21,7 @@
       #./mango.nix
       #./niri.nix
       ./plasma.nix
+      ./qt.nix
       #./umbriel.nix
       # ./trackt-scrobbler/module.nix
       # ./deck_tracker.nix
@@ -54,7 +55,12 @@
     # calibre
     9090
   ];
-  networking.networkmanager.enable = true;
+  networking.networkmanager = {
+    enable = true;
+    plugins = with pkgs; [
+      networkmanager-openvpn
+    ];
+  };
   networking.nameservers = [ "1.1.1.1#one.one.one.one" "1.0.0.1#one.one.one.one" ];
   services.resolved = {
     enable = true;
@@ -301,6 +307,7 @@
     ffmpeg-full
     #
     vscode
+    openvpn
   ];
 
   # services.ollama = {
