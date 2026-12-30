@@ -2,8 +2,8 @@
 {
   qt = {
     enable = true;
-    style = "kvantum";
-    platformTheme = "qt5ct";
+    # style = "kvantum";
+    # platformTheme = "qt5ct";
   };
   environment.systemPackages =  with pkgs; [
     kdePackages.qt6ct

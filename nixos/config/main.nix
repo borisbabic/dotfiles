@@ -306,6 +306,8 @@
     #
     vscode
     openvpn
+    # subtitle downloader
+    # subliminal
   ];
 
   # services.ollama = {
