@@ -2,6 +2,7 @@
 let
   for_lazyvim = with pkgs; [
     lazygit
+    delta
     gcc
     unzip
     luarocks
